@@ -10,10 +10,13 @@
 <body>
 
     <!-- Sticky Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm" aria-label="Main navigation">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="index.html">Rachel's Portfolio</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <a class="navbar-brand fw-bold" href="index.html" aria-label="Rachel portfolio home">
+                <span class="brand-mark" aria-hidden="true">AR</span>
+                <span>Rachel's <span class="brand-accent">Portfolio</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
@@ -28,7 +31,8 @@
     </nav>
 
     <!-- Biography / Profile Summary -->
-    <section class="container py-5">
+    <main>
+    <section class="container section-spacing">
         <div class="row align-items-center">
             <div class="col-lg-5 mb-4 mb-lg-0 text-center">
                 <img src="WhatsApp%20Image%202026-10-19%20at%208.38.30%20AM.jpeg" alt="Ayuen" class="profile-photo">
@@ -64,7 +68,7 @@
                                 </tr>
                                 <tr>
                                     <td>Key Coursework</td>
-                                    <td>Web Design,C Programming, Database Systems(DBMS) and Software Engineering Ethics</td>
+                                    <td>Web Design, C Programming, Database Systems (DBMS), and Software Engineering Ethics</td>
                                     <td>Core Technical Modules</td>
                                 </tr>
                             </tbody>
@@ -76,7 +80,7 @@
     </section>
 
     <!-- Skills & Competencies -->
-    <section class="container py-5">
+    <section class="container section-spacing">
         <h2 class="text-center fw-bold mb-4">Skills & Competencies</h2>
         <div class="row justify-content-center">
             <div class="col-lg-8">
@@ -99,13 +103,15 @@
     <section class="bg-light py-5">
         <div class="container text-center">
             <h2 class="fw-bold mb-3">Interests & Hobbies</h2>
-            <p class="text-muted w-75 mx-auto">Outside of the computer lab and lectures, l enjoys exploring emerging tech trends, reading technology blogs, collaborative coding projects, and discovering innovative ways technology improves everyday life.</p>
+            <p class="text-muted w-75 mx-auto">Outside of the computer lab and lectures, I enjoy exploring emerging tech trends, reading technology blogs, collaborative coding projects, and discovering innovative ways technology improves everyday life.</p>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="bg-dark text-white text-center py-4">
+    <footer class="site-footer">
         <div class="container">
+            <a class="footer-brand" href="index.html">Rachel's Portfolio</a>
             <p class="mb-0">&copy; 2026 Rachel. All Rights Reserved.</p>
         </div>
     </footer>

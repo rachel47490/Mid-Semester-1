@@ -10,10 +10,13 @@
 <body>
 
     <!-- Sticky Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm" aria-label="Main navigation">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="index.html">Rachel's Portfolio</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <a class="navbar-brand fw-bold" href="index.html" aria-label="Rachel portfolio home">
+                <span class="brand-mark" aria-hidden="true">AR</span>
+                <span>Rachel's <span class="brand-accent">Portfolio</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
@@ -28,7 +31,8 @@
     </nav>
 
     <!-- Self-Motivation Video Section -->
-    <section class="container py-5">
+    <main>
+    <section class="container section-spacing">
         <h2 class="text-center fw-bold mb-4">Self-Motivation Video</h2>
         <div class="row justify-content-center">
             <div class="col-lg-8">
@@ -59,7 +63,7 @@
                 </div>
                 <div class="col-md-4">
                     <div class="card shadow-sm border-0 h-100 border border-2 border-info">
-                        <img src="WhatsApp%20Image%202026-10-19%20at%201.06.48%20PM.jpeg" class="card-img-top" alt="Discussion with my friends" style="height: 280px; object-fit: cover;">
+                        <img src="WhatsApp%20Image%202026-10-19%20at%201.06.48%20PM.jpeg" class="card-img-top" alt="A discussion with friends" style="height: 280px; object-fit: cover;">
                         <div class="card-body">
                             <h5 class="card-title">Discussing with Friends</h5>
                             <p class="card-text text-muted">Sharing ideas and discussing with my friends.</p>
@@ -78,10 +82,12 @@
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="bg-dark text-white text-center py-4">
+    <footer class="site-footer">
         <div class="container">
+            <a class="footer-brand" href="index.html">Rachel's Portfolio</a>
             <p class="mb-0">&copy; 2026 Rachel. All Rights Reserved.</p>
         </div>
     </footer>

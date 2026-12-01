@@ -5,15 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact - Rachel</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="mainstyles.css">
 </head>
 <body>
 
     <!-- Sticky Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm" aria-label="Main navigation">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="index.html">Rachel's Portfolio</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <a class="navbar-brand fw-bold" href="index.html" aria-label="Rachel portfolio home">
+                <span class="brand-mark" aria-hidden="true">AR</span>
+                <span>Rachel's <span class="brand-accent">Portfolio</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
@@ -28,7 +31,8 @@
     </nav>
 
     <!-- Contact Information & Form Section -->
-    <section class="container py-5">
+    <main>
+    <section class="container section-spacing">
         <h2 class="text-center fw-bold mb-5">Get In Touch</h2>
         <div class="row g-5">
             <!-- Contact Details -->
@@ -37,11 +41,11 @@
                     <h3 class="h4 fw-bold mb-3">Contact Information</h3>
                     <p class="text-muted mb-4">Have questions, feedback, or want to collaborate on a software project? Feel free to reach out!</p>
                     <ul class="list-unstyled mb-0">
-                        <li class="mb-3"><strong>University Email:</strong> rachel@university.ac.ug</li>
-                        <li class="mb-3"><strong>Phone:</strong> +256 770574913</li>
+                        <li class="mb-3"><strong>University Email:</strong> <a href="mailto:rachel@university.ac.ug">rachel@university.ac.ug</a></li>
+                        <li class="mb-3"><strong>Phone:</strong> <a href="tel:+256770574913">+256 770 574913</a></li>
                         <li class="mb-3"><strong>Location:</strong> Computer Science Department</li>
-                        <li class="mb-3"><strong>GitHub:</strong> github.com/rachel47490</li>
-                        <li class="mb-3"><strong>LinkedIn:</strong> linkedin.com/in/ayuenrachel</li>
+                        <li class="mb-3"><strong>GitHub:</strong> <a href="https://github.com/rachel47490" target="_blank" rel="noopener noreferrer">github.com/rachel47490</a></li>
+                        <li class="mb-3"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ayuenrachel" target="_blank" rel="noopener noreferrer">linkedin.com/in/ayuenrachel</a></li>
                     </ul>
                 </div>
             </div>
@@ -50,24 +54,25 @@
             <div class="col-lg-7">
                 <div class="p-4 bg-white rounded shadow-sm border">
                     <h3 class="h4 fw-bold mb-3">Send a Message</h3>
-                    <form>
+                    <form id="contact-form">
                         <div class="mb-3">
                             <label for="fullName" class="form-label">Full Name</label>
-                            <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+                            <input type="text" class="form-control" id="fullName" name="name" placeholder="Enter your full name" required>
                         </div>
                         <div class="mb-3">
                             <label for="emailAddress" class="form-label">Email Address</label>
-                            <input type="email" class="form-control" id="emailAddress" placeholder="name@example.com" required>
+                            <input type="email" class="form-control" id="emailAddress" name="email" placeholder="name@example.com" required>
                         </div>
                         <div class="mb-3">
                             <label for="subject" class="form-label">Subject</label>
-                            <input type="text" class="form-control" id="subject" placeholder="Project Inquiry / Feedback">
+                            <input type="text" class="form-control" id="subject" name="subject" placeholder="Project Inquiry / Feedback">
                         </div>
                         <div class="mb-3">
                             <label for="message" class="form-label">Message</label>
-                            <textarea class="form-control" id="message" rows="4" placeholder="Type your message here..." required></textarea>
+                            <textarea class="form-control" id="message" name="message" rows="4" placeholder="Type your message here..." required></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary w-100 py-2">Submit Message</button>
+                        <button type="submit" class="btn btn-accent w-100 py-2">Send via Email</button>
+                        <p id="form-status" class="small text-muted mt-3 mb-0" role="status" aria-live="polite"></p>
                     </form>
                 </div>
             </div>
@@ -78,18 +83,32 @@
     <section class="pb-5">
         <div class="container">
             <div class="ratio ratio-21x9 shadow rounded overflow-hidden">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.752!2d32.6167!3d0.5333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zVmVudWU!5e0!3m2!1sen!2sug!4v1650000000000!5m2!1sen!2sug" allowfullscreen="" loading="lazy"></iframe>
+                <iframe src="https://maps.google.com/maps?q=Uganda&t=&z=7&ie=UTF8&iwloc=&output=embed" title="Map showing Uganda" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="bg-dark text-white text-center py-4">
+    <footer class="site-footer">
         <div class="container">
+            <a class="footer-brand" href="index.html">Rachel's Portfolio</a>
             <p class="mb-0">&copy; 2026 Rachel. All Rights Reserved.</p>
         </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById("contact-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+            const name = document.getElementById("fullName").value.trim();
+            const email = document.getElementById("emailAddress").value.trim();
+            const subject = document.getElementById("subject").value.trim() || "Portfolio website inquiry";
+            const message = document.getElementById("message").value.trim();
+            const body = `From: ${name}\nEmail: ${email}\n\n${message}`;
+            document.getElementById("form-status").textContent = "Opening your email application...";
+            window.location.href = `mailto:rachel@university.ac.ug?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        });
+    </script>
 </body>
 </html>

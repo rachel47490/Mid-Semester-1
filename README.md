@@ -7,7 +7,7 @@ A responsive portfolio website introducing Ayuen, a software engineering student
 - **Home** (`index.html`) — introduction and areas of focus.
 - **About Me** (`about.html`) — biography, education, skills, and interests.
 - **Gallery** (`gallery.html`) — personal photo and video.
-- **Contact** (`contact.html`) — email contact link.
+- **Contact** (`contact.html`) — contact details, email form, and location map.
 
 ## Run locally
 
